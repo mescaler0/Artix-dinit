@@ -7,7 +7,7 @@ Mount your drive: mount /dev/sdXX /mnt (where your Artix root is).
 Download the script directly into your new home folder:
 
 Bash
-curl -L https://your-link.com/artix-fullsetup.sh -o /mnt/home/youruser/artix-fullsetup.sh
+curl -L https://your-link.com/artix_setup.sh -o /mnt/home/youruser/artix_setup.sh
 Reboot into the disk
 
 
@@ -25,8 +25,8 @@ Write it manually using vi or nano.
 Run it:
 
 Bash
-chmod +x artix-fullsetup.sh
-./artix-fullsetup.sh
+chmod +x artix_setup.sh
+./artix_setup.sh
 
 
 3. The Final Handshake: After the script finishes, perform these three manual steps to lock everything in:
